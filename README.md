@@ -1,11 +1,59 @@
-- 👋 Hi, I’m @bouchra91
-- 👀 I’m interested in learning Data science 
-- 🌱 I’m currently learning front-end dev for my project also c++ to begin my path on data .
-- 💞️ I’m looking to collaborate on my first project to create an app .
-- 📫 How to reach me send me a message on my gmail bouchramerah91@gmail.com .
+# Hi, I'm an EEEA Student 👋
 
+I’m currently studying **EEEA with a specialization in Embedded Systems**.
 
-<!---
-bouchra91/bouchra91 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m interested in both **hardware and software**, and I enjoy working on projects that combine electronics, embedded programming, and web technologies.
+
+## ⚡ What I’m Interested In
+
+* Embedded Systems
+* Electronics
+* Web Development
+* IoT
+* Artificial Intelligence
+* Hardware / Software Integration
+
+## 🛠️ What I’ve Worked On
+
+I have completed projects in:
+
+* Web development
+* Electronics
+* Embedded systems
+* Hardware and software integration
+
+These projects helped me build experience across both software and electronics, and made me especially interested in projects where both fields come together.
+
+## 🤖 AI & Future Goals
+
+I’m also very interested in **Artificial Intelligence**, especially how AI can be integrated into:
+
+* Embedded devices
+* Smart systems
+* IoT applications
+* Automation
+* Intelligent hardware
+
+My goal is to continue building projects that combine **electronics, embedded systems, software development, and AI**.
+
+## 💻 Technologies
+
+`C` `Python` `HTML` `CSS` `JavaScript` `Arduino` `Git` `GitHub`
+
+## 🚀 Currently Learning
+
+* Embedded programming
+* Advanced electronics
+* Web development
+* Artificial Intelligence
+* IoT systems
+
+## 📌 Projects
+
+You can find my projects below, including work in:
+
+* Web
+* Electronics
+* Embedded Systems
+
+I’m always looking to learn, build, and explore new technologies.
