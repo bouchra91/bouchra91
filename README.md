@@ -38,7 +38,7 @@ My goal is to continue building projects that combine **electronics, embedded sy
 
 ## 💻 Technologies
 
-`C` `Python` `HTML` `CSS` `JavaScript` `Arduino` `Git` `GitHub`
+`C` `Python` `HTML` `CSS` `JavaScript` `Arduino` `Git` `GitHub` `Java` `SQL` `NoSQL`
 
 ## 🚀 Currently Learning
 
